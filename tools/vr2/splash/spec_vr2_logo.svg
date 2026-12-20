@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Pinedra SPEC VR2</title>
+<desc id="desc">The SPEC VR2 mark as the start animation draws it: Pinedra's P in yellow lines, "SPEC VR", a 2 and the
+wordmark on a blue plate. The P's lines are its four pen strokes in the order drawn (tools/vr2/splash/art.py reads
+this file: straight lines only, absolute coordinates, one closed outline a subpath, holes after their letter).</desc>
+<rect id="plate" width="600" height="600" fill="#112168"/>
+<g id="mark" transform="translate(-21.66 38.69) scale(1.6082)" fill="none" stroke="#FEF100" stroke-width="5.6"
+   stroke-linejoin="miter" stroke-linecap="square">
+  <path d="M48 232 L48 24 L152 24 L208 80 L208 136 L152 192 L96 192"/>
+  <path d="M48 232 L96 232 L96 72 L48 24"/>
+  <path d="M208 80 L96 144"/>
+  <path d="M96 72 L208 136"/>
+</g>
+<path id="wordmark" fill="#FFFFFF" fill-rule="evenodd"
+  d="M50.6 541.7 L50.6 455.6 L102.7 455.6 L114.5 468.5 L114.5 503 L102.7 515.9 L69.4 515.9 L69.4 541.7 Z
+     M69.4 498.6 L93.2 498.6 L95.9 495 L95.9 476 L92 472.7 L69.4 472.7 Z
+     M126.5 455.6 L144.9 455.6 L144.9 541.7 L126.5 541.7 Z
+     M225.5 541.7 L206.8 541.7 L177.4 491.2 L177.4 541.7 L159.7 541.7 L159.7 455.6 L178.3 455.6 L207.9 506.3 L207.9 455.6 L225.5 455.6 Z
+     M300.3 455.6 L300.3 472.7 L258.8 472.7 L258.8 490.2 L293.3 490.2 L293.3 507.3 L258.8 507.3 L258.8 524.5 L300.3 524.5 L300.3 541.7 L240.4 541.7 L240.4 455.6 Z
+     M312.9 541.7 L312.9 455.6 L360.1 455.6 L377.7 475 L377.7 522.4 L360.1 541.7 Z
+     M331.6 524.5 L352.2 524.5 L359.1 516.9 L359.1 480.5 L352.2 472.7 L331.6 472.7 Z
+     M390.5 455.6 L442.5 455.6 L454.4 468.5 L454.4 499.7 L442.5 512.8 L458.3 541.7 L436.7 541.7 L421.9 513.7 L409.2 513.7 L409.2 541.7 L390.5 541.7 Z
+     M409.2 496.6 L432.9 496.6 L435.6 492.9 L435.6 476 L432 472.7 L409.2 472.7 Z
+     M493.6 455.6 L518.2 455.6 L543.7 541.7 L524 541.7 L519.2 524.5 L492.7 524.5 L487.6 541.7 L468.1 541.7 Z
+     M505.9 476 L497.6 507.3 L514.3 507.3 Z"/>
+<path id="spec" fill="#FEF100" fill-rule="evenodd"
+  d="M363.2 73.1 L363.2 79.6 L343.9 79.6 L343.9 85.6 L363.2 85.6 L363.2 105.7 L337.8 105.7 L337.8 99 L357.3 99 L357.3 93.4 L337.8 93.4 L337.8 73.1 Z
+     M395.8 73.1 L395.8 93.4 L377.4 93.4 L377.4 105.7 L371.2 105.7 L371.2 73.1 Z
+     M377.4 85.6 L389.2 85.6 L389.2 79.6 L377.4 79.6 Z
+     M429 105.7 L403.5 105.7 L403.5 73.1 L429 73.1 L429 79.6 L409.7 79.6 L409.7 85.6 L427.1 85.6 L427.1 93.4 L409.7 93.4 L409.7 99 L429 99 Z
+     M461 105.7 L435.6 105.7 L435.6 73.1 L461 73.1 L461 79.6 L443.1 79.6 L443.1 99 L461 99 Z"/>
+<path id="vr" fill="#FFFFFF" fill-rule="evenodd"
+  d="M508.5 72.4 L495.7 106.4 L482.4 106.4 L471.4 72.4 L482.4 72.4 L489.6 95.8 L497.6 72.4 Z
+     M510.5 72.4 L537.1 72.4 L542.5 78.2 L542.5 89.5 L536.1 95.8 L543.9 106.4 L530.8 106.4 L524.3 97 L520.8 95.8 L520.8 106.4 L510.5 106.4 Z
+     M520.8 80.7 L520.8 88.3 L532 88.3 L530.8 80.7 Z"/>
+<path id="two" fill="#FFFFFF" fill-rule="evenodd"
+  d="M337.5 125.4 L504.8 125.4 L543.7 164.3 L543.7 265.5 L394.5 335.6 L394.5 358.6 L543.7 358.6 L543.7 416.5 L337.5 416.5 L337.5 298.5 L486.6 228.5 L486.6 183.4 L337.5 183.4 Z"/>
+</svg>
