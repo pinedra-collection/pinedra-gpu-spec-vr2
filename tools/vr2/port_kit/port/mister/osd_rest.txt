@@ -1,0 +1,25 @@
+# The lines of the core's own OSD that a game's lines stand before (the clock, the Video page, the
+# buttons' names and the version), for the OSD lines' tool (--rest) when a port is started without
+# Pinedra Collection. They belong to core 0.3.0: take both from the same release.
+# 885 of the 927 characters a core's menu has for a game.
+H0h5O[67:66],GPU clock,133 MHz,120 MHz,109 MHz,100 MHz;
+H0h5-;
+P1,Video;
+h0P1-,Set in Pinedra Collection;
+h0P1-,(Settings: Display);
+H0P1-;
+H0P1O[7],Aspect ratio,Original,Full screen;
+H0P1-;
+H0P1O[2:1],Analog video,Auto,31 kHz (480p),15 kHz;
+H0P1O[4:3],15 kHz lines,Auto,Interlaced,Progressive;
+H0P1O[5],15 kHz refresh,60 Hz,50 Hz;
+H0P1O[6],VSync follows,HDMI,Analog video;
+H0P1-;
+H0P1O[12:8],CRT left/right,0,+2,+4,+6,+8,+10,+12,+14,+16,+18,+20,+22,+24,+26,+28,+30,-32,-30,-28,-26,-24,-22,-20,-18,-16,-14,-12,-10,-8,-6,-4,-2;
+H0P1O[17:13],CRT up/down,0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,+13,+14,+15,-16,-15,-14,-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;
+H0P1O[24:20],CRT visible area,100%,99%,98%,97%,96%,95%,94%,93%,92%,91%,90%,89%,88%,87%,86%,85%,84%,83%,82%,81%,80%;
+H0P1O[19:18],CRT flicker filter,Off,Light,Full;
+-;
+J,A,B,X,Y,L,R,Select,Start,L2,R2,L3,R3;
+jn,A,B,X,Y,L,R,Select,Start;
+V,v0.3.0;
